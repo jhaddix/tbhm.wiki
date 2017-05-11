@@ -6,7 +6,7 @@ These methodology pieces are presented as an abbreviated testing methodology for
 
 The current sections are divided as follows:
 
-* [Philosophy](/1_Philosophy.markdown)
+* [Philosophy](https://github.com/jhaddix/tbhm/wiki/Philosophy)
 * [Discovery](/2_Discovery.markdown)
 * [Mapping](/3_Mapping.markdown)
 * [Authorization and Sessions](/4_Authorization_and_Session.markdown)
